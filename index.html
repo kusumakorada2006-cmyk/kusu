@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Super Bikes Showcase</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #ff3c00;
+    }
+
+    .bike-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .bike-card {
+      background-color: #1f1f1f;
+      border: 1px solid #333;
+      border-radius: 10px;
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .bike-card:hover {
+      transform: scale(1.05);
+    }
+
+    .bike-card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .bike-info {
+      padding: 15px;
+    }
+
+    .bike-info h2 {
+      margin-top: 0;
+      color: #ff3c00;
+    }
+
+    .bike-info p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1f1f1f;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏍️ Super Bikes Showcase</h1>
+  </header>
+
+  <div class="bike-container">
+    <!-- Bike 1 -->
+    <div class="bike-card">
+      <img src="https://cdn.pixabay.com/photo/2016/11/18/12/52/motorcycle-1836962_960_720.jpg" alt="Yamaha R1">
+      <div class="bike-info">
+        <h2>Yamaha YZF-R1</h2>
+        <p>A superbike with MotoGP-inspired technology, designed for speed and performance on track and street.</p>
+      </div>
+    </div>
+
+    <!-- Bike 2 -->
+    <div class="bike-card">
+      <img src="https://cdn.pixabay.com/photo/2018/06/09/13/36/motorbike-3464653_960_720.jpg" alt="Ducati Panigale V4">
+      <div class="bike-info">
+        <h2>Ducati Panigale V4</h2>
+        <p>An Italian masterpiece with a powerful V4 engine, aggressive design, and track-ready aerodynamics.</p>
+      </div>
+    </div>
+
+    <!-- Bike 3 -->
+    <div class="bike-card">
+      <img src="https://cdn.pixabay.com/photo/2020/02/16/11/52/motorcycle-4852753_960_720.jpg" alt="BMW S1000RR">
+      <div class="bike-info">
+        <h2>BMW S1000RR</h2>
+        <p>High-performance German engineering with advanced electronics, stunning power, and precise handling.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Super Bikes Gallery | All Rights Reserved
+  </footer>
+
+</body>
+</html>
